@@ -13,7 +13,7 @@ Buka [`index.html`](index.html) dan cari dua komen `EDIT DI SINI`:
 1. **Akaun sosial** — tukar `href="#"` kepada link TikTok / Facebook / YouTube anda.
 2. **Slot affiliate** — tukar `href="#"` kepada link affiliate anda (Shopee, Lazada, Amazon, dsb.).
 
-Butang derma PayPal **sudah berfungsi** — tiada apa perlu diubah.
+Sokongan: scan **QR DuitNow** di halaman untuk derma. Halaman ini tiada pautan PayPal.
 
 Edit terus di GitHub (klik pensil ✏️ pada fail) atau minta AI anda ubah suai — fail ini satu fail sahaja, tiada kompleksiti.
 
